@@ -1,0 +1,22 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "linkedin-agent-skill-ptbr",
+  "description": "Versão em português do Brasil das onze skills de LinkedIn criadas por Jake Schincariol.",
+  "owner": {
+    "name": "Alexsandro de Oliveira",
+    "url": "https://github.com/consultoria-alexoliveira"
+  },
+  "plugins": [
+    {
+      "name": "linkedin-agent-ptbr",
+      "description": "Versão em português do Brasil das onze skills de LinkedIn criadas por Jake Schincariol.",
+      "source": "./",
+      "category": "productivity",
+      "author": {
+        "name": "Jake Schincariol",
+        "url": "https://opusjake.ai"
+      },
+      "homepage": "https://opusjake.ai/r/linkedin-agent"
+    }
+  ]
+}

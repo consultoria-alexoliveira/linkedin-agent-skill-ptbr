@@ -1,0 +1,19 @@
+{
+  "name": "linkedin-agent-ptbr",
+  "description": "Versão em português do Brasil das onze skills de LinkedIn criadas por Jake Schincariol. Tradução e adaptação de Alexsandro de Oliveira.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Jake Schincariol",
+    "url": "https://opusjake.ai"
+  },
+  "homepage": "https://opusjake.ai/r/linkedin-agent",
+  "repository": "https://github.com/consultoria-alexoliveira/linkedin-agent-skill-ptbr",
+  "license": "MIT",
+  "keywords": [
+    "linkedin",
+    "conteudo",
+    "escrita",
+    "humanizador",
+    "pt-br"
+  ]
+}

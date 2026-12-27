@@ -1,0 +1,79 @@
+{
+  "version": "1.0",
+  "total": 100,
+  "note": "Doze itens. Avalie cada um com honestidade: nota generosa não ajuda ninguém. A maioria dos perfis fica entre 30 e 50 na primeira passada.",
+  "items": [
+    {
+      "id": "headline",
+      "full_marks": "Diz quem você ajuda e o que muda para a pessoa, traz uma prova e não é o cargo. Usa os 220 caracteres, não 60.",
+      "name": "título",
+      "points": 12
+    },
+    {
+      "id": "about_open",
+      "full_marks": "As duas primeiras linhas, tudo que aparece antes do 'ver mais', dizem o problema do leitor. Nada de 'apaixonado por', de biografia em terceira pessoa ou de abrir com o próprio nome.",
+      "name": "sobre, 2 primeiras linhas",
+      "points": 10
+    },
+    {
+      "id": "about_body",
+      "full_marks": "Escrito para uma pessoa só, falando com 'você': o problema dela, o que você faz, um número como prova, o próximo passo. Menos de 1.400 caracteres.",
+      "name": "sobre, corpo",
+      "points": 10
+    },
+    {
+      "id": "featured",
+      "full_marks": "Três itens: o post de melhor desempenho, uma prova e o jeito de falar com você. Nada vazio, nada velho.",
+      "name": "destaques",
+      "points": 8
+    },
+    {
+      "id": "banner",
+      "full_marks": "Uma linha de posicionamento e um jeito de falar com você. Nem o degradê padrão, nem foto genérica de prédios.",
+      "name": "capa",
+      "points": 6
+    },
+    {
+      "id": "photo",
+      "full_marks": "O rosto ocupa cerca de 60% do quadro, olhos visíveis, tirada nos últimos dois anos, fundo que não distrai.",
+      "name": "foto",
+      "points": 6
+    },
+    {
+      "id": "current_role",
+      "full_marks": "Uma linha de escopo, depois de dois a três resultados com números. Tarefa não é resultado.",
+      "name": "cargo atual",
+      "points": 10
+    },
+    {
+      "id": "experience_depth",
+      "full_marks": "Os dois últimos cargos detalhados, e tudo com mais de dez anos resumido a uma linha cada.",
+      "name": "experiência",
+      "points": 8
+    },
+    {
+      "id": "skills",
+      "full_marks": "As três principais são as três pelas quais você quer ser contratado, e têm recomendações de competência. As outras 47 são ruído.",
+      "name": "competências",
+      "points": 6
+    },
+    {
+      "id": "recommendations",
+      "full_marks": "Pelo menos três recebidas nos últimos dois anos, cada uma citando um resultado específico, não o caráter.",
+      "name": "recomendações",
+      "points": 8
+    },
+    {
+      "id": "activity",
+      "full_marks": "Postou ou comentou nos últimos sete dias. Atividade vazia parece perfil abandonado.",
+      "name": "atividade",
+      "points": 10
+    },
+    {
+      "id": "contact",
+      "full_marks": "URL personalizada, e-mail ou link de agenda funcionando nas informações de contato e o mesmo @ das outras redes.",
+      "name": "contato",
+      "points": 6
+    }
+  ]
+}

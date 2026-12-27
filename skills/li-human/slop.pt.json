@@ -1,0 +1,780 @@
+{
+  "version": "1.0",
+  "note": "Lista em portugues do Brasil. Com 'replace' troca sozinho; replace vazio apaga no comeco da frase; action 'flag' so aponta. A ordem importa: a primeira que casar vence. Caracteres invisiveis e tipografia vem do slop.json. Pode editar.",
+  "phrases": [
+    {
+      "regex": "(?:no|em um|num) (?:mundo|cenário|mercado|ambiente|contexto) (?:\\w+ ){0,3}(?:de hoje|atual|dos dias de hoje)",
+      "label": "no mundo ... de hoje",
+      "replace": "",
+      "family": "abertura"
+    },
+    {
+      "regex": "(?:em um|num) (?:mundo|cenário|mercado|ambiente|contexto) (?:cada vez mais|em constante) \\w+",
+      "label": "em um mundo cada vez mais ...",
+      "replace": "",
+      "family": "abertura"
+    },
+    {
+      "regex": "na era (?:digital|da informação|da inteligência artificial|da ia)",
+      "label": "na era digital",
+      "replace": "",
+      "family": "abertura"
+    },
+    {
+      "regex": "não é (?:segredo|novidade)(?: para ninguém)? que",
+      "label": "não é segredo que",
+      "replace": "",
+      "family": "abertura"
+    },
+    {
+      "regex": "(?:vale|cabe|é importante|é válido|convém) (?:ressaltar|destacar|salientar|mencionar|frisar|notar) que",
+      "label": "vale ressaltar que",
+      "replace": "",
+      "family": "abertura"
+    },
+    {
+      "regex": "(?:estou|estamos) (?:muito |super |extremamente )?(?:feliz|felizes|animad[oa]s?|empolgad[oa]s?|honrad[oa]s?|orgulhos[oa]s?) (?:em|por) (?:compartilhar|anunciar|informar) que",
+      "label": "estou feliz em compartilhar que",
+      "replace": "",
+      "family": "abertura"
+    },
+    {
+      "regex": "é com (?:grande|muita|muito|imensa|enorme) (?:alegria|satisfação|honra|felicidade|orgulho|prazer) que (?:compartilho|anuncio|informo|compartilhamos|anunciamos|informamos) que",
+      "label": "é com grande satisfação que anuncio que",
+      "replace": "",
+      "family": "abertura"
+    },
+    {
+      "regex": "sejamos sinceros",
+      "label": "sejamos sinceros",
+      "replace": "",
+      "family": "abertura"
+    },
+    {
+      "regex": "sejamos honestos",
+      "label": "sejamos honestos",
+      "replace": "",
+      "family": "abertura"
+    },
+    {
+      "regex": "vamos ser sinceros",
+      "label": "vamos ser sinceros",
+      "replace": "",
+      "family": "abertura"
+    },
+    {
+      "regex": "vamos ser honestos",
+      "label": "vamos ser honestos",
+      "replace": "",
+      "family": "abertura"
+    },
+    {
+      "regex": "vamos encarar os fatos",
+      "label": "vamos encarar os fatos",
+      "replace": "",
+      "family": "abertura"
+    },
+    {
+      "regex": "imagine a cena",
+      "label": "imagine a cena",
+      "replace": "",
+      "family": "abertura"
+    },
+    {
+      "regex": "imagine o seguinte",
+      "label": "imagine o seguinte",
+      "replace": "",
+      "family": "abertura"
+    },
+    {
+      "regex": "aqui está a verdade",
+      "label": "aqui está a verdade",
+      "replace": "",
+      "family": "abertura"
+    },
+    {
+      "regex": "a dura verdade é que",
+      "label": "a dura verdade é que",
+      "replace": "",
+      "family": "abertura"
+    },
+    {
+      "regex": "sem mais delongas",
+      "label": "sem mais delongas",
+      "replace": "",
+      "family": "abertura"
+    },
+    {
+      "regex": "apertem os cintos",
+      "label": "apertem os cintos",
+      "replace": "",
+      "family": "abertura"
+    },
+    {
+      "regex": "aperte os cintos",
+      "label": "aperte os cintos",
+      "replace": "",
+      "family": "abertura"
+    },
+    {
+      "regex": "alerta de spoiler",
+      "label": "alerta de spoiler",
+      "replace": "",
+      "family": "abertura"
+    },
+    {
+      "regex": "spoiler",
+      "label": "spoiler",
+      "replace": "",
+      "family": "abertura"
+    },
+    {
+      "regex": "deixa isso assentar",
+      "label": "deixa isso assentar",
+      "replace": "",
+      "family": "fecho"
+    },
+    {
+      "regex": "deixe isso assentar",
+      "label": "deixe isso assentar",
+      "replace": "",
+      "family": "fecho"
+    },
+    {
+      "regex": "pense nisso",
+      "label": "pense nisso",
+      "replace": "",
+      "family": "fecho"
+    },
+    {
+      "regex": "pensa nisso",
+      "label": "pensa nisso",
+      "replace": "",
+      "family": "fecho"
+    },
+    {
+      "regex": "reflita sobre isso",
+      "label": "reflita sobre isso",
+      "replace": "",
+      "family": "fecho"
+    },
+    {
+      "regex": "leia de novo",
+      "label": "leia de novo",
+      "replace": "",
+      "family": "fecho"
+    },
+    {
+      "regex": "leia isso de novo",
+      "label": "leia isso de novo",
+      "replace": "",
+      "family": "fecho"
+    },
+    {
+      "regex": "leia novamente",
+      "label": "leia novamente",
+      "replace": "",
+      "family": "fecho"
+    },
+    {
+      "regex": "a escolha é sua",
+      "label": "a escolha é sua",
+      "replace": "",
+      "family": "fecho"
+    },
+    {
+      "regex": "o futuro é agora",
+      "label": "o futuro é agora",
+      "replace": "",
+      "family": "fecho"
+    },
+    {
+      "regex": "o futuro já chegou",
+      "label": "o futuro já chegou",
+      "replace": "",
+      "family": "fecho"
+    },
+    {
+      "regex": "o futuro chegou",
+      "label": "o futuro chegou",
+      "replace": "",
+      "family": "fecho"
+    },
+    {
+      "regex": "fica a reflexão",
+      "label": "fica a reflexão",
+      "replace": "",
+      "family": "fecho"
+    },
+    {
+      "regex": "fica a dica",
+      "label": "fica a dica",
+      "replace": "",
+      "family": "fecho"
+    },
+    {
+      "regex": "salva esse post",
+      "label": "salva esse post",
+      "replace": "",
+      "family": "fecho"
+    },
+    {
+      "regex": "salve este post",
+      "label": "salve este post",
+      "replace": "",
+      "family": "fecho"
+    },
+    {
+      "regex": "salva esse post para depois",
+      "label": "salva esse post para depois",
+      "replace": "",
+      "family": "fecho"
+    },
+    {
+      "regex": "salve este post para depois",
+      "label": "salve este post para depois",
+      "replace": "",
+      "family": "fecho"
+    },
+    {
+      "regex": "comente aqui embaixo",
+      "label": "comente aqui embaixo",
+      "replace": "",
+      "family": "fecho"
+    },
+    {
+      "regex": "comenta aqui embaixo",
+      "label": "comenta aqui embaixo",
+      "replace": "",
+      "family": "fecho"
+    },
+    {
+      "regex": "deixe seu comentário",
+      "label": "deixe seu comentário",
+      "replace": "",
+      "family": "fecho"
+    }
+  ],
+  "words": [
+    {
+      "find": "robusto",
+      "replace": "sólido",
+      "family": "adjetivo"
+    },
+    {
+      "find": "robusta",
+      "replace": "sólida",
+      "family": "adjetivo"
+    },
+    {
+      "find": "robustos",
+      "replace": "sólidos",
+      "family": "adjetivo"
+    },
+    {
+      "find": "robustas",
+      "replace": "sólidas",
+      "family": "adjetivo"
+    },
+    {
+      "find": "crucial",
+      "replace": "importante",
+      "family": "adjetivo"
+    },
+    {
+      "find": "cruciais",
+      "replace": "importantes",
+      "family": "adjetivo"
+    },
+    {
+      "find": "primordial",
+      "replace": "importante",
+      "family": "adjetivo"
+    },
+    {
+      "find": "primordiais",
+      "replace": "importantes",
+      "family": "adjetivo"
+    },
+    {
+      "find": "é fundamental",
+      "replace": "é importante",
+      "family": "adjetivo"
+    },
+    {
+      "find": "são fundamentais",
+      "replace": "são importantes",
+      "family": "adjetivo"
+    },
+    {
+      "find": "meticuloso",
+      "replace": "cuidadoso",
+      "family": "adjetivo"
+    },
+    {
+      "find": "meticulosa",
+      "replace": "cuidadosa",
+      "family": "adjetivo"
+    },
+    {
+      "find": "meticulosos",
+      "replace": "cuidadosos",
+      "family": "adjetivo"
+    },
+    {
+      "find": "meticulosas",
+      "replace": "cuidadosas",
+      "family": "adjetivo"
+    },
+    {
+      "find": "meticulosamente",
+      "replace": "com cuidado",
+      "family": "adjetivo"
+    },
+    {
+      "find": "nos dias de hoje",
+      "replace": "hoje",
+      "family": "conectivo"
+    },
+    {
+      "find": "nos dias atuais",
+      "replace": "hoje",
+      "family": "conectivo"
+    },
+    {
+      "find": "com o intuito de",
+      "replace": "para",
+      "family": "conectivo"
+    },
+    {
+      "find": "com o objetivo de",
+      "replace": "para",
+      "family": "conectivo"
+    },
+    {
+      "find": "ademais",
+      "replace": "além disso",
+      "family": "conectivo"
+    },
+    {
+      "find": "outrossim",
+      "replace": "além disso",
+      "family": "conectivo"
+    },
+    {
+      "find": "destarte",
+      "replace": "assim",
+      "family": "conectivo"
+    },
+    {
+      "find": "tive a oportunidade de",
+      "replace": "pude",
+      "family": "conectivo"
+    },
+    {
+      "find": "tivemos a oportunidade de",
+      "replace": "pudemos",
+      "family": "conectivo"
+    },
+    {
+      "find": "utilizar",
+      "replace": "usar",
+      "family": "verbo"
+    },
+    {
+      "find": "utilizo",
+      "replace": "uso",
+      "family": "verbo"
+    },
+    {
+      "find": "utiliza",
+      "replace": "usa",
+      "family": "verbo"
+    },
+    {
+      "find": "utilizamos",
+      "replace": "usamos",
+      "family": "verbo"
+    },
+    {
+      "find": "utilizam",
+      "replace": "usam",
+      "family": "verbo"
+    },
+    {
+      "find": "utilizei",
+      "replace": "usei",
+      "family": "verbo"
+    },
+    {
+      "find": "utilizou",
+      "replace": "usou",
+      "family": "verbo"
+    },
+    {
+      "find": "utilizaram",
+      "replace": "usaram",
+      "family": "verbo"
+    },
+    {
+      "find": "utilizava",
+      "replace": "usava",
+      "family": "verbo"
+    },
+    {
+      "find": "utilizavam",
+      "replace": "usavam",
+      "family": "verbo"
+    },
+    {
+      "find": "utilizávamos",
+      "replace": "usávamos",
+      "family": "verbo"
+    },
+    {
+      "find": "utilizando",
+      "replace": "usando",
+      "family": "verbo"
+    },
+    {
+      "find": "utilizado",
+      "replace": "usado",
+      "family": "verbo"
+    },
+    {
+      "find": "utilizada",
+      "replace": "usada",
+      "family": "verbo"
+    },
+    {
+      "find": "utilizados",
+      "replace": "usados",
+      "family": "verbo"
+    },
+    {
+      "find": "utilizadas",
+      "replace": "usadas",
+      "family": "verbo"
+    },
+    {
+      "find": "utilize",
+      "replace": "use",
+      "family": "verbo"
+    },
+    {
+      "find": "utilizem",
+      "replace": "usem",
+      "family": "verbo"
+    },
+    {
+      "find": "utilizará",
+      "replace": "usará",
+      "family": "verbo"
+    },
+    {
+      "find": "utilizarão",
+      "replace": "usarão",
+      "family": "verbo"
+    },
+    {
+      "find": "utilizaremos",
+      "replace": "usaremos",
+      "family": "verbo"
+    },
+    {
+      "find": "utilizaria",
+      "replace": "usaria",
+      "family": "verbo"
+    },
+    {
+      "find": "utilizariam",
+      "replace": "usariam",
+      "family": "verbo"
+    },
+    {
+      "regex": "alavanc(?!as?\\b|agem\\b|agens\\b)\\w+",
+      "label": "alavancar",
+      "action": "flag",
+      "tip": "Diga o que aconteceu: vender mais, crescer, usar.",
+      "family": "verbo"
+    },
+    {
+      "regex": "potencializ\\w+",
+      "label": "potencializar",
+      "action": "flag",
+      "tip": "Melhorar, aumentar? Quanto?",
+      "family": "verbo"
+    },
+    {
+      "regex": "ressignific\\w+",
+      "label": "ressignificar",
+      "action": "flag",
+      "tip": "Mudar, repensar.",
+      "family": "verbo"
+    },
+    {
+      "regex": "empoder\\w+",
+      "label": "empoderar",
+      "action": "flag",
+      "tip": "Diga o que a pessoa passou a poder fazer.",
+      "family": "verbo"
+    },
+    {
+      "regex": "revolucion(?:ar|ou|a|am|ando|aram|ará)",
+      "label": "revolucionar",
+      "action": "flag",
+      "tip": "Mudar. E mostre o quê.",
+      "family": "verbo"
+    },
+    {
+      "regex": "agreg\\w+ valor",
+      "label": "agregar valor",
+      "action": "flag",
+      "tip": "Qual valor? Diga em tempo ou dinheiro.",
+      "family": "verbo"
+    },
+    {
+      "regex": "mergulh\\w+ (?:de cabeça|fundo|no universo|no mundo)",
+      "label": "mergulhar fundo",
+      "action": "flag",
+      "tip": "Estudar, olhar de perto.",
+      "family": "verbo"
+    },
+    {
+      "regex": "(?:desbloque|destrav|liber)\\w+ (?:\\w+ ){0,3}potencial",
+      "label": "desbloquear o potencial",
+      "action": "flag",
+      "tip": "Diga o resultado concreto.",
+      "family": "verbo"
+    },
+    {
+      "regex": "(?:elev|lev)\\w+ (?:\\w+ ){0,4}(?:próximo nível|outro patamar|novo patamar|outro nível)",
+      "label": "levar ao próximo nível",
+      "action": "flag",
+      "tip": "Diga de quanto para quanto.",
+      "family": "verbo"
+    },
+    {
+      "regex": "faz\\w* (?:toda )?a diferença",
+      "label": "fazer a diferença",
+      "action": "flag",
+      "tip": "Que diferença? Mostre.",
+      "family": "verbo"
+    },
+    {
+      "regex": "(?:estou|estamos) (?:muito |super |extremamente )?(?:feliz|felizes|animad[oa]s?|empolgad[oa]s?|honrad[oa]s?) (?:em|por) (?:compartilhar|anunciar)",
+      "label": "estou feliz em compartilhar",
+      "action": "flag",
+      "tip": "Comece pela notícia.",
+      "family": "abertura"
+    },
+    {
+      "regex": "é com (?:grande|muita|muito|imensa|enorme) (?:alegria|satisfação|honra|felicidade|orgulho|prazer) que",
+      "label": "é com grande satisfação que",
+      "action": "flag",
+      "tip": "Comece pela notícia.",
+      "family": "abertura"
+    },
+    {
+      "regex": "disruptiv\\w+",
+      "label": "disruptivo",
+      "action": "flag",
+      "tip": "Diga o que ficou diferente.",
+      "family": "adjetivo"
+    },
+    {
+      "regex": "inovador(?:a|es|as)?",
+      "label": "inovador",
+      "action": "flag",
+      "tip": "Diga o que é novo.",
+      "family": "adjetivo"
+    },
+    {
+      "regex": "holístic\\w+",
+      "label": "holístico",
+      "action": "flag",
+      "tip": "Completo, inteiro.",
+      "family": "adjetivo"
+    },
+    {
+      "regex": "inestimáve(?:l|is)",
+      "label": "inestimável",
+      "action": "flag",
+      "tip": "Diga quanto valeu.",
+      "family": "adjetivo"
+    },
+    {
+      "regex": "(?:vasta|ampla) gama de",
+      "label": "ampla gama de",
+      "action": "flag",
+      "tip": "Vários. Ou o número.",
+      "family": "adjetivo"
+    },
+    {
+      "regex": "uma (?:infinidade|miríade) de",
+      "label": "uma infinidade de",
+      "action": "flag",
+      "tip": "Muitos. Ou o número.",
+      "family": "adjetivo"
+    },
+    {
+      "regex": "de ponta\\b(?! a\\b|-)",
+      "label": "de ponta",
+      "action": "flag",
+      "tip": "Diga qual tecnologia.",
+      "family": "adjetivo"
+    },
+    {
+      "regex": "em constante (?:evolução|transformação|mudança)",
+      "label": "em constante evolução",
+      "action": "flag",
+      "tip": "Corte, ou diga o que mudou.",
+      "family": "adjetivo"
+    },
+    {
+      "regex": "sinergias?",
+      "label": "sinergia",
+      "action": "flag",
+      "tip": "Diga o que um fez pelo outro.",
+      "family": "substantivo"
+    },
+    {
+      "regex": "mindset",
+      "label": "mindset",
+      "action": "flag",
+      "tip": "Jeito de pensar.",
+      "family": "substantivo"
+    },
+    {
+      "regex": "game[- ]changers?",
+      "label": "game changer",
+      "action": "flag",
+      "tip": "Diga o que mudou.",
+      "family": "substantivo"
+    },
+    {
+      "regex": "divisor(?:es)? de águas",
+      "label": "divisor de águas",
+      "action": "flag",
+      "tip": "Diga o antes e o depois.",
+      "family": "substantivo"
+    },
+    {
+      "regex": "virada de chave",
+      "label": "virada de chave",
+      "action": "flag",
+      "tip": "Diga o que mudou naquele dia.",
+      "family": "substantivo"
+    },
+    {
+      "regex": "(?:minha|nossa|sua|essa|nessa|esta|nesta|uma) jornada(?! (?:de trabalho|semanal|diária|dupla|de \\d))",
+      "label": "jornada",
+      "action": "flag",
+      "tip": "Processo, caminho, os anos em que...",
+      "family": "substantivo"
+    },
+    {
+      "regex": "ecossistema de (?:inovação|negócios|startups)",
+      "label": "ecossistema de inovação",
+      "action": "flag",
+      "tip": "Diga quem são.",
+      "family": "substantivo"
+    },
+    {
+      "regex": "zona de conforto",
+      "label": "zona de conforto",
+      "action": "flag",
+      "tip": "Diga do que você teve medo.",
+      "family": "substantivo"
+    },
+    {
+      "regex": "fora da caixa",
+      "label": "fora da caixa",
+      "action": "flag",
+      "tip": "Mostre a ideia.",
+      "family": "substantivo"
+    },
+    {
+      "regex": "no que (?:diz respeito|tange) (?:a|à|ao|às|aos)",
+      "label": "no que diz respeito a",
+      "action": "flag",
+      "tip": "Sobre, em.",
+      "family": "conectivo"
+    },
+    {
+      "regex": "no (?:fim|final) das contas",
+      "label": "no fim das contas",
+      "action": "flag",
+      "tip": "Corte se não fizer falta.",
+      "family": "conectivo"
+    }
+  ],
+  "structures": [
+    {
+      "id": "nao-e-so",
+      "regex": "(?i)\\bnão (?:é|se trata) (?:só|apenas|somente) [^.!?\\n]{2,60}[,.;:] (?:é|se trata|trata-se)\\b",
+      "name": "\"Não é só X, é Y\"",
+      "fix": "Diga só o Y."
+    },
+    {
+      "id": "nao-so-mas",
+      "regex": "(?i)\\bnão (?:é |são )?(?:só|apenas|somente)\\b[^.!?\\n]{2,80}\\bmas (?:também|sim)\\b",
+      "name": "\"Não só X, mas também Y\"",
+      "fix": "Divida em duas frases ou corte a metade fraca."
+    },
+    {
+      "id": "nao-e-x-e-y",
+      "regex": "(?i)\\bnão (?:é|se trata) (?!só\\b|apenas\\b|somente\\b)[^.!?\\n]{2,60}[,.;:] (?:é|se trata|trata-se)\\b",
+      "name": "\"Não é (sobre) X. É (sobre) Y.\"",
+      "fix": "Comece pelo Y. A virada ensaiada entrega."
+    },
+    {
+      "id": "o-resultado",
+      "regex": "(?im)^\\s*(?:e )?(?:o resultado|o melhor|a melhor parte|o detalhe|o segredo|o problema|a lição|sabe por quê|por quê)\\?\\s*$",
+      "name": "Pergunta retórica sozinha na linha",
+      "fix": "Responda direto, sem suspense."
+    },
+    {
+      "id": "o-que-aprendi",
+      "regex": "(?i)\\b(?:aqui está|aqui vai|eis|veja) o que (?:eu )?(?:aprendi|aprendemos)\\b",
+      "name": "\"Aqui está o que aprendi\"",
+      "fix": "Conte a lição direto."
+    },
+    {
+      "id": "trio",
+      "regex": "(?i)\\b\\w+, \\w+ e \\w+[.!]",
+      "name": "Lista de três palavras",
+      "fix": "Use duas ou quatro. Três é o ritmo padrão da IA."
+    },
+    {
+      "id": "rocket",
+      "regex": "[🚀🔥💡✨🎯]",
+      "name": "Emoji de foguete, fogo, lâmpada, brilho ou alvo",
+      "fix": "No máximo um emoji, e nenhum desses cinco."
+    },
+    {
+      "id": "hashtags",
+      "regex": "(?:#\\w+[ \\t]*){5,}",
+      "name": "Cinco ou mais hashtags",
+      "fix": "Use até três."
+    },
+    {
+      "id": "como-ia",
+      "regex": "(?i)\\bcomo (?:uma ia|uma inteligência artificial|(?:um )?modelo de linguagem)\\b",
+      "name": "A IA falando de si",
+      "fix": "Apague a frase."
+    },
+    {
+      "id": "em-resumo",
+      "regex": "(?i)^\\s*(?:em resumo|em suma|resumindo|concluindo|em conclusão|para concluir)\\b",
+      "name": "Fecho de redação",
+      "fix": "Post não precisa de conclusão."
+    },
+    {
+      "id": "isca",
+      "regex": "(?i)(?:\\bconcordam?\\?|\\be você\\?|\\bo que vocês? acham?\\?|\\bfaz sentido(?: (?:para|pra) (?:você|vocês))?\\?|\\bquem mais\\b[^.!?\\n]*\\?|\\bvocê já passou por isso\\?)[^\\w\\n]*$",
+      "name": "Pergunta genérica para ganhar comentário",
+      "fix": "Pergunte algo que só este post poderia perguntar."
+    }
+  ]
+}

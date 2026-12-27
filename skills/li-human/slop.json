@@ -1,0 +1,785 @@
+{
+  "version": "1.0",
+  "note": "Lista em inglês, usada por humanize.py e detect.py em textos em inglês. As trocas são em inglês de propósito. 'invisible' e 'typographic' valem para os dois idiomas. Pode editar.",
+  "invisible": [
+    {
+      "cp": "U+200B",
+      "name": "espaço de largura zero",
+      "action": "delete"
+    },
+    {
+      "cp": "U+200C",
+      "name": "separador de largura zero",
+      "action": "delete"
+    },
+    {
+      "cp": "U+200D",
+      "name": "conector de largura zero",
+      "action": "delete"
+    },
+    {
+      "cp": "U+2060",
+      "name": "conector de palavras",
+      "action": "delete"
+    },
+    {
+      "cp": "U+FEFF",
+      "name": "marca de ordem de bytes (BOM)",
+      "action": "delete"
+    },
+    {
+      "cp": "U+00AD",
+      "name": "hífen opcional",
+      "action": "delete"
+    },
+    {
+      "cp": "U+180E",
+      "name": "separador de vogal mongol",
+      "action": "delete"
+    },
+    {
+      "cp": "U+061C",
+      "name": "marca de letra árabe",
+      "action": "delete"
+    },
+    {
+      "cp": "U+200E",
+      "name": "marca esquerda-direita",
+      "action": "delete"
+    },
+    {
+      "cp": "U+200F",
+      "name": "marca direita-esquerda",
+      "action": "delete"
+    },
+    {
+      "cp": "U+E0000-U+E007F",
+      "name": "caracteres de etiqueta (texto escondido)",
+      "action": "delete"
+    },
+    {
+      "cp": "U+00A0",
+      "name": "espaço fixo",
+      "action": "space"
+    },
+    {
+      "cp": "U+202F",
+      "name": "espaço fixo estreito",
+      "action": "space"
+    },
+    {
+      "cp": "U+2009",
+      "name": "espaço fino",
+      "action": "space"
+    },
+    {
+      "cp": "U+2007",
+      "name": "espaço de algarismo",
+      "action": "space"
+    },
+    {
+      "cp": "U+2003",
+      "name": "espaço largo (eme)",
+      "action": "space"
+    },
+    {
+      "cp": "U+2002",
+      "name": "espaço médio (ene)",
+      "action": "space"
+    }
+  ],
+  "typographic": [
+    {
+      "from": "—",
+      "name": "travessão",
+      "to": ", "
+    },
+    {
+      "from": "–",
+      "name": "meia-risca",
+      "to": "-"
+    },
+    {
+      "from": "‘",
+      "name": "aspa simples de abertura",
+      "to": "'"
+    },
+    {
+      "from": "’",
+      "name": "aspa simples de fechamento",
+      "to": "'"
+    },
+    {
+      "from": "“",
+      "name": "aspas duplas de abertura",
+      "to": "\""
+    },
+    {
+      "from": "”",
+      "name": "aspas duplas de fechamento",
+      "to": "\""
+    },
+    {
+      "from": "…",
+      "name": "reticências",
+      "to": "..."
+    },
+    {
+      "from": "′",
+      "name": "sinal de minuto",
+      "to": "'"
+    },
+    {
+      "from": "·",
+      "name": "ponto médio",
+      "to": "-"
+    },
+    {
+      "from": "•",
+      "name": "marcador",
+      "to": "-"
+    },
+    {
+      "from": "→",
+      "name": "seta para a direita",
+      "to": "->"
+    }
+  ],
+  "words": [
+    {
+      "find": "delve into",
+      "replace": "look at",
+      "family": "verbo"
+    },
+    {
+      "find": "delve",
+      "replace": "look",
+      "family": "verbo"
+    },
+    {
+      "find": "dive deep into",
+      "replace": "get into",
+      "family": "verbo"
+    },
+    {
+      "find": "deep dive",
+      "replace": "breakdown",
+      "family": "substantivo"
+    },
+    {
+      "find": "leverage",
+      "replace": "use",
+      "family": "verbo"
+    },
+    {
+      "find": "leveraging",
+      "replace": "using",
+      "family": "verbo"
+    },
+    {
+      "find": "utilize",
+      "replace": "use",
+      "family": "verbo"
+    },
+    {
+      "find": "utilizing",
+      "replace": "using",
+      "family": "verbo"
+    },
+    {
+      "find": "harness",
+      "replace": "use",
+      "family": "verbo"
+    },
+    {
+      "find": "embark on",
+      "replace": "start",
+      "family": "verbo"
+    },
+    {
+      "find": "foster",
+      "replace": "build",
+      "family": "verbo"
+    },
+    {
+      "find": "facilitate",
+      "replace": "help",
+      "family": "verbo"
+    },
+    {
+      "find": "showcase",
+      "replace": "show",
+      "family": "verbo"
+    },
+    {
+      "find": "unlock",
+      "replace": "get",
+      "family": "verbo"
+    },
+    {
+      "find": "elevate",
+      "replace": "improve",
+      "family": "verbo"
+    },
+    {
+      "find": "streamline",
+      "replace": "simplify",
+      "family": "verbo"
+    },
+    {
+      "find": "spearhead",
+      "replace": "lead",
+      "family": "verbo"
+    },
+    {
+      "find": "underscore",
+      "replace": "show",
+      "family": "verbo"
+    },
+    {
+      "find": "underscores",
+      "replace": "shows",
+      "family": "verbo"
+    },
+    {
+      "find": "cultivate",
+      "replace": "build",
+      "family": "verbo"
+    },
+    {
+      "find": "amplify",
+      "replace": "boost",
+      "family": "verbo"
+    },
+    {
+      "find": "curate",
+      "replace": "pick",
+      "family": "verbo"
+    },
+    {
+      "find": "curated",
+      "replace": "picked",
+      "family": "verbo"
+    },
+    {
+      "find": "empower",
+      "replace": "let",
+      "family": "verbo"
+    },
+    {
+      "find": "revolutionize",
+      "replace": "change",
+      "family": "verbo"
+    },
+    {
+      "find": "transformative",
+      "replace": "big",
+      "family": "adjetivo"
+    },
+    {
+      "find": "robust",
+      "replace": "solid",
+      "family": "adjetivo"
+    },
+    {
+      "find": "seamless",
+      "replace": "clean",
+      "family": "adjetivo"
+    },
+    {
+      "find": "seamlessly",
+      "replace": "cleanly",
+      "family": "adjetivo"
+    },
+    {
+      "find": "pivotal",
+      "replace": "key",
+      "family": "adjetivo"
+    },
+    {
+      "find": "crucial",
+      "replace": "important",
+      "family": "adjetivo"
+    },
+    {
+      "find": "vital",
+      "replace": "important",
+      "family": "adjetivo"
+    },
+    {
+      "find": "comprehensive",
+      "replace": "complete",
+      "family": "adjetivo"
+    },
+    {
+      "find": "cutting-edge",
+      "replace": "new",
+      "family": "adjetivo"
+    },
+    {
+      "find": "game-changing",
+      "replace": "big",
+      "family": "adjetivo"
+    },
+    {
+      "find": "game-changer",
+      "replace": "big deal",
+      "family": "substantivo"
+    },
+    {
+      "find": "groundbreaking",
+      "replace": "new",
+      "family": "adjetivo"
+    },
+    {
+      "find": "unparalleled",
+      "replace": "unmatched",
+      "family": "adjetivo"
+    },
+    {
+      "find": "invaluable",
+      "replace": "useful",
+      "family": "adjetivo"
+    },
+    {
+      "find": "meticulous",
+      "replace": "careful",
+      "family": "adjetivo"
+    },
+    {
+      "find": "meticulously",
+      "replace": "carefully",
+      "family": "adjetivo"
+    },
+    {
+      "find": "myriad of",
+      "replace": "many",
+      "family": "adjetivo"
+    },
+    {
+      "find": "myriad",
+      "replace": "many",
+      "family": "adjetivo"
+    },
+    {
+      "find": "multifaceted",
+      "replace": "complicated",
+      "family": "adjetivo"
+    },
+    {
+      "find": "holistic",
+      "replace": "whole",
+      "family": "adjetivo"
+    },
+    {
+      "find": "bespoke",
+      "replace": "custom",
+      "family": "adjetivo"
+    },
+    {
+      "find": "innovative",
+      "replace": "new",
+      "family": "adjetivo"
+    },
+    {
+      "find": "profound",
+      "replace": "big",
+      "family": "adjetivo"
+    },
+    {
+      "find": "remarkable",
+      "replace": "notable",
+      "family": "adjetivo"
+    },
+    {
+      "find": "compelling",
+      "replace": "convincing",
+      "family": "adjetivo"
+    },
+    {
+      "find": "tapestry",
+      "replace": "mix",
+      "family": "substantivo"
+    },
+    {
+      "find": "realm",
+      "replace": "world",
+      "family": "substantivo"
+    },
+    {
+      "find": "landscape",
+      "replace": "market",
+      "family": "substantivo"
+    },
+    {
+      "find": "journey",
+      "replace": "process",
+      "family": "substantivo"
+    },
+    {
+      "find": "testament to",
+      "replace": "proof of",
+      "family": "substantivo"
+    },
+    {
+      "find": "cornerstone",
+      "replace": "base",
+      "family": "substantivo"
+    },
+    {
+      "find": "beacon",
+      "replace": "signal",
+      "family": "substantivo"
+    },
+    {
+      "find": "paradigm",
+      "replace": "model",
+      "family": "substantivo"
+    },
+    {
+      "find": "synergy",
+      "replace": "overlap",
+      "family": "substantivo"
+    },
+    {
+      "find": "ecosystem",
+      "replace": "system",
+      "family": "substantivo"
+    },
+    {
+      "find": "treasure trove",
+      "replace": "pile",
+      "family": "substantivo"
+    },
+    {
+      "find": "plethora of",
+      "replace": "lots of",
+      "family": "substantivo"
+    },
+    {
+      "find": "plethora",
+      "replace": "lots",
+      "family": "substantivo"
+    },
+    {
+      "find": "arsenal",
+      "replace": "set",
+      "family": "substantivo"
+    },
+    {
+      "find": "north star",
+      "replace": "goal",
+      "family": "substantivo"
+    },
+    {
+      "find": "moreover",
+      "replace": "also",
+      "family": "conectivo"
+    },
+    {
+      "find": "furthermore",
+      "replace": "also",
+      "family": "conectivo"
+    },
+    {
+      "find": "additionally",
+      "replace": "also",
+      "family": "conectivo"
+    },
+    {
+      "find": "nevertheless",
+      "replace": "still",
+      "family": "conectivo"
+    },
+    {
+      "find": "consequently",
+      "replace": "so",
+      "family": "conectivo"
+    },
+    {
+      "find": "thus",
+      "replace": "so",
+      "family": "conectivo"
+    },
+    {
+      "find": "hence",
+      "replace": "so",
+      "family": "conectivo"
+    },
+    {
+      "find": "notably",
+      "replace": "",
+      "family": "conectivo"
+    },
+    {
+      "find": "importantly",
+      "replace": "",
+      "family": "conectivo"
+    },
+    {
+      "find": "ultimately",
+      "replace": "in the end",
+      "family": "conectivo"
+    },
+    {
+      "find": "in essence",
+      "replace": "basically",
+      "family": "conectivo"
+    },
+    {
+      "find": "in conclusion",
+      "replace": "so",
+      "family": "conectivo"
+    },
+    {
+      "find": "when it comes to",
+      "replace": "with",
+      "family": "conectivo"
+    },
+    {
+      "find": "in order to",
+      "replace": "to",
+      "family": "conectivo"
+    },
+    {
+      "find": "a wide range of",
+      "replace": "many",
+      "family": "conectivo"
+    },
+    {
+      "find": "it is worth noting that",
+      "replace": "note that",
+      "family": "conectivo"
+    }
+  ],
+  "phrases": [
+    {
+      "find": "in today's fast-paced world",
+      "replace": "right now",
+      "family": "abertura"
+    },
+    {
+      "find": "in today's digital age",
+      "replace": "right now",
+      "family": "abertura"
+    },
+    {
+      "find": "in the ever-evolving landscape of",
+      "replace": "in",
+      "family": "abertura"
+    },
+    {
+      "find": "in the ever-changing world of",
+      "replace": "in",
+      "family": "abertura"
+    },
+    {
+      "find": "let's face it",
+      "replace": "",
+      "family": "abertura"
+    },
+    {
+      "find": "here's the thing",
+      "replace": "",
+      "family": "abertura"
+    },
+    {
+      "find": "picture this",
+      "replace": "",
+      "family": "abertura"
+    },
+    {
+      "find": "imagine a world where",
+      "replace": "imagine if",
+      "family": "abertura"
+    },
+    {
+      "find": "it's no secret that",
+      "replace": "",
+      "family": "abertura"
+    },
+    {
+      "find": "we've all been there",
+      "replace": "",
+      "family": "abertura"
+    },
+    {
+      "find": "let that sink in",
+      "replace": "",
+      "family": "fecho"
+    },
+    {
+      "find": "the choice is yours",
+      "replace": "",
+      "family": "fecho"
+    },
+    {
+      "find": "food for thought",
+      "replace": "",
+      "family": "fecho"
+    },
+    {
+      "find": "the future is here",
+      "replace": "",
+      "family": "fecho"
+    },
+    {
+      "find": "what are your thoughts?",
+      "replace": "",
+      "family": "fecho"
+    },
+    {
+      "find": "drop a comment below",
+      "replace": "",
+      "family": "fecho"
+    },
+    {
+      "find": "at the end of the day",
+      "replace": "",
+      "family": "fecho"
+    },
+    {
+      "find": "needle-moving",
+      "replace": "useful",
+      "family": "fecho"
+    },
+    {
+      "find": "move the needle",
+      "replace": "make a difference",
+      "family": "fecho"
+    },
+    {
+      "find": "a testament to",
+      "replace": "proof of",
+      "family": "substantivo"
+    },
+    {
+      "find": "had the opportunity to",
+      "replace": "got to",
+      "family": "conectivo"
+    },
+    {
+      "find": "i am excited to announce",
+      "replace": "",
+      "family": "abertura"
+    },
+    {
+      "find": "i'm thrilled to share",
+      "replace": "",
+      "family": "abertura"
+    },
+    {
+      "find": "i am humbled to",
+      "replace": "",
+      "family": "abertura"
+    },
+    {
+      "find": "without further ado",
+      "replace": "",
+      "family": "abertura"
+    },
+    {
+      "find": "buckle up",
+      "replace": "",
+      "family": "abertura"
+    },
+    {
+      "find": "the harsh truth is",
+      "replace": "",
+      "family": "abertura"
+    },
+    {
+      "find": "spoiler alert",
+      "replace": "",
+      "family": "abertura"
+    },
+    {
+      "find": "read that again",
+      "replace": "",
+      "family": "fecho"
+    },
+    {
+      "find": "you're welcome",
+      "replace": "",
+      "family": "fecho"
+    },
+    {
+      "find": "save this for later",
+      "replace": "",
+      "family": "fecho"
+    },
+    {
+      "find": "who's with me",
+      "replace": "",
+      "family": "fecho"
+    }
+  ],
+  "structures": [
+    {
+      "id": "not-just",
+      "regex": "(?i)\\bit'?s not (?:just|only) [^.!?\\n]{2,60}[,.] it'?s\\b",
+      "name": "\"It's not just X, it's Y\" (não é só X, é Y)",
+      "fix": "Diga a única coisa que você quer dizer. Apague a metade de preparação."
+    },
+    {
+      "id": "not-only",
+      "regex": "(?i)\\bnot only\\b[^.!?\\n]{2,80}\\bbut also\\b",
+      "name": "\"Not only X but also Y\" (não só X, mas também Y)",
+      "fix": "Divida em duas frases ou corte a metade fraca."
+    },
+    {
+      "id": "isnt-about",
+      "regex": "(?i)\\b(?:this|it) is(?:n'?t| not) about [^.!?\\n]{2,60}[.!] it'?s about\\b",
+      "name": "\"It isn't about X. It's about Y.\" (não é sobre X, é sobre Y)",
+      "fix": "Comece pelo Y. A virada ensaiada entrega."
+    },
+    {
+      "id": "the-result",
+      "regex": "(?i)^\\s*(?:the result|the best part|the kicker|the catch)\\?\\s*$",
+      "name": "Pergunta retórica sozinha na linha",
+      "fix": "Responda direto, sem suspense."
+    },
+    {
+      "id": "heres-what",
+      "regex": "(?i)\\bhere'?s what (?:i|we) learned\\b",
+      "name": "\"Here's what I learned\" (veja o que aprendi)",
+      "fix": "Conte a lição. Pule o anúncio."
+    },
+    {
+      "id": "triad",
+      "regex": "(?i)\\b\\w+, \\w+, and \\w+\\.",
+      "name": "Lista de três",
+      "fix": "Dois itens ou quatro. Três é o ritmo padrão da IA."
+    },
+    {
+      "id": "rocket",
+      "regex": "[\\U0001F680\\U0001F525\\U0001F4A1\\u2728\\U0001F3AF]",
+      "name": "Emoji de foguete, fogo, lâmpada, brilho ou alvo",
+      "fix": "No máximo um emoji, e nenhum desses cinco."
+    },
+    {
+      "id": "hashtag-wall",
+      "regex": "(?:#\\w+[ \\t]*){5,}",
+      "name": "Cinco ou mais hashtags",
+      "fix": "Use até três. O LinkedIn parou de premiar o paredão."
+    },
+    {
+      "id": "as-an-ai",
+      "regex": "(?i)\\bas an ai\\b|\\bas a language model\\b",
+      "name": "A IA falando de si",
+      "fix": "Apague a frase."
+    },
+    {
+      "id": "in-summary",
+      "regex": "(?i)^\\s*(?:in summary|to summarize|in conclusion)\\b",
+      "name": "Fecho de redação",
+      "fix": "Post não precisa de parágrafo de conclusão."
+    },
+    {
+      "id": "engagement-bait",
+      "regex": "(?i)\\b(?:agree\\?|thoughts\\?|who else\\b|am i wrong\\?)\\s*$",
+      "name": "Pergunta genérica para ganhar comentário",
+      "fix": "Pergunte algo que só você poderia perguntar, sobre o ponto logo acima."
+    }
+  ]
+}

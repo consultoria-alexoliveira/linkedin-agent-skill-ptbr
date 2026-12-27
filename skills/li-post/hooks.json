@@ -1,0 +1,181 @@
+{
+  "version": "1.0",
+  "note": "21 fórmulas de gancho. A linha 1 de um post de LinkedIn é o jogo inteiro: o feed corta em cerca de 210 caracteres no computador e 140 no celular antes do 'ver mais', então o gancho precisa se sustentar sozinho. Cada fórmula traz modelo, exemplo preenchido, para que serve e como costuma ser estragada. Os exemplos são modelos: nunca use os números deles como se fossem do usuário.",
+  "rules": [
+    "Uma ideia por gancho. Se precisa emendar duas frases com vírgula, são dois posts.",
+    "A linha 2 não é gancho, é a recompensa da linha 1. Nunca a gaste com preparação.",
+    "Nada de interrogação na linha 1, a menos que a pergunta seja tão específica que só você poderia fazer.",
+    "Números ganham de adjetivos. 'R$ 4.200' ganha de 'muito dinheiro' sempre.",
+    "Se o gancho funciona com o nome de qualquer outra pessoa, não é o seu gancho."
+  ],
+  "hooks": [
+    {
+      "id": 1,
+      "name": "Do contra",
+      "template": "Todo mundo diz {conselho comum}. Depois de {experiência específica}, acho que está errado.",
+      "example": "Todo mundo diz para postar todo dia. Postei 4 vezes por semana durante um ano e passei todos que postam diariamente na minha área.",
+      "best_for": "Firmar um ponto de vista. A maior taxa de comentários de todas as fórmulas.",
+      "trap": "Ser do contra sobre algo em que ninguém acredita. A crença precisa ser mesmo comum."
+    },
+    {
+      "id": 2,
+      "name": "Número revelado",
+      "template": "Eu {fiz algo} por {N} {dias/semanas}. Veja o que aconteceu de verdade.",
+      "example": "Mandei 400 mensagens frias em 30 dias. 11 responderam. 2 viraram clientes.",
+      "best_for": "Experimentos, desafios, tudo que tem resultado contável.",
+      "trap": "Enterrar o número. Ponha na linha 1 ou a fórmula não faz nada."
+    },
+    {
+      "id": 3,
+      "name": "Confissão de erro",
+      "template": "{Custo específico} foi o que {um erro} me custou.",
+      "example": "R$ 18.000 foi o que me custou não ter contrato em março passado.",
+      "best_for": "Confiança. As pessoas encaminham os posts em que você sai mal.",
+      "trap": "Erro de falsa humildade. 'Eu me importo demais' soa como vaidade e mata o post."
+    },
+    {
+      "id": 4,
+      "name": "Antes e depois",
+      "template": "{Tempo atrás} eu {situação ruim}. Hoje eu {situação boa}. A diferença foi {uma coisa}.",
+      "example": "Há 18 meses eu escrevia propostas às 2 da manhã. Hoje mando em 6 minutos. Um modelo resolveu.",
+      "best_for": "Provar que você já fez o caminho que o leitor quer fazer.",
+      "trap": "Transformação em três partes. Cite uma alavanca só ou o leitor para de acreditar."
+    },
+    {
+      "id": 5,
+      "name": "Promessa de lista",
+      "template": "{N} coisas que eu queria que tivessem me contado antes de {marco}.",
+      "example": "7 coisas que eu queria que tivessem me contado antes de contratar meu primeiro funcionário.",
+      "best_for": "Salvamentos. A maior taxa de salvamento das 21, e o LinkedIn dá muito peso a isso.",
+      "trap": "N acima de 10. O leitor não acredita que você tem 15 boas, e você não tem."
+    },
+    {
+      "id": 6,
+      "name": "Segredo de quem é de dentro",
+      "template": "Depois de {N} anos {fazendo algo}, esta é a parte que ninguém põe {na vaga/no curso/na apresentação}.",
+      "example": "Depois de 9 anos vendendo em agência, esta é a parte que ninguém põe na descrição da vaga.",
+      "best_for": "Opiniões com credencial. Só funciona se os anos forem reais.",
+      "trap": "Prometer um segredo e entregar o que todo mundo sabe. Os comentários vão dizer."
+    },
+    {
+      "id": 7,
+      "name": "O puxão de orelha",
+      "template": "Se você ainda {faz algo ultrapassado}, pare.",
+      "example": "Se você ainda escreve seus posts direto na caixa do LinkedIn, pare.",
+      "best_for": "Posts curtos com uma instrução. A mais rápida de escrever das 21.",
+      "trap": "Criticar algo que ninguém faz. Ou pior, criticar o próprio público com desprezo."
+    },
+    {
+      "id": 8,
+      "name": "Pergunta com dilema",
+      "template": "{Cenário específico com custo real}. O que você faz?",
+      "example": "Seu melhor cliente pede 40% de desconto e dá a entender que sai se não tiver. O que você faz?",
+      "best_for": "Volume de comentários. As pessoas respondem a cenários e ignoram 'o que acham?'.",
+      "trap": "Pergunta com resposta certa óbvia. Precisa haver um dilema de verdade."
+    },
+    {
+      "id": 9,
+      "name": "Abertura em cena",
+      "template": "\"{Fala}\"\\n\\n{Quem disse, quando e por que importou}.",
+      "example": "\"Vamos fechar com alguém mais barato.\"\\n\\nEsse e-mail chegou 40 minutos depois que mandei minha melhor proposta do ano.",
+      "best_for": "Posts longos que contam história. O maior tempo de leitura.",
+      "trap": "Diálogo que ninguém diria. Use a frase real, inclusive as partes feias."
+    },
+    {
+      "id": 10,
+      "name": "A prova",
+      "template": "{Captura de tela ou número exato}. {Uma frase de contexto}.",
+      "example": "3 clientes, 11 dias, nenhuma reunião marcada. Esta é a sequência exata que fez isso.",
+      "best_for": "Tudo que você consegue provar. Com imagem junto, o alcance quase dobra.",
+      "trap": "Prova sem história. O número abre a porta, a história é a sala."
+    },
+    {
+      "id": 11,
+      "name": "Mito derrubado",
+      "template": "{Explicação popular} não é o motivo de {resultado ruim} estar acontecendo com você.",
+      "example": "O algoritmo não é o motivo de seus posts morrerem.",
+      "best_for": "Mudar o enquadramento. Prepara você para entregar a causa real na linha 3.",
+      "trap": "Derrubar o mito e nunca dizer o que entra no lugar. Sempre diga."
+    },
+    {
+      "id": 12,
+      "name": "A comparação",
+      "template": "{Opção cara} contra {opção barata}. {Veredito surpreendente}.",
+      "example": "Uma agência de marca de R$ 12.000 contra uma ferramenta de R$ 20 e um fim de semana. O fim de semana ganhou.",
+      "best_for": "Posts de ferramenta e processo. Taxa de compartilhamento muito alta.",
+      "trap": "Comparação injusta. Reconheça o que a opção cara faz mesmo melhor."
+    },
+    {
+      "id": 13,
+      "name": "Permissão",
+      "template": "Você pode {algo de que o leitor sente culpa}.",
+      "example": "Você pode recusar um trabalho que paga bem e te faz infeliz.",
+      "best_for": "Alcance além da sua área. Vão mais longe que posts táticos.",
+      "trap": "Autocuidado genérico. Tem que ser específico da vida de trabalho do seu leitor."
+    },
+    {
+      "id": 14,
+      "name": "Quebra de padrão",
+      "template": "{Uma linha de uma a três palavras, com ponto final.}",
+      "example": "Fui demitido.",
+      "best_for": "Parar a rolagem na hora. O espaço em branco faz o trabalho.",
+      "trap": "Excesso. Uma vez por mês. Se todo post começa assim, vira cacoete."
+    },
+    {
+      "id": 15,
+      "name": "O aviso",
+      "template": "{Prática comum} está custando a você, em silêncio, {algo específico com que ele se importa}.",
+      "example": "Sua 'ligação rapidinha para alinhar' está custando, em silêncio, seis horas por semana.",
+      "best_for": "Público que sente o problema, mas ainda não ligou a causa ao custo.",
+      "trap": "Medo sem saída. Dê a solução no mesmo post ou você só deixou alguém ansioso."
+    },
+    {
+      "id": 16,
+      "name": "Bom contra ótimo",
+      "template": "{Profissional} bom {faz X}. {Profissional} ótimo {faz Y}.",
+      "example": "Vendedor bom responde à pergunta. Vendedor ótimo pergunta por que ela foi feita.",
+      "best_for": "Frases citáveis, feitas para a captura de tela.",
+      "trap": "Distinção que no fundo é só 'se esforce mais'. Y tem que ser outra ação, não mais esforço."
+    },
+    {
+      "id": 17,
+      "name": "Marco de tempo",
+      "template": "Eu levava {muito tempo} para {tarefa}. Hoje levo {pouco tempo}.",
+      "example": "Eu levava 5 horas para escrever uma semana de posts. Hoje levo 20 minutos.",
+      "best_for": "Posts de ferramenta, sistema e automação. O gancho mais forte para um passo a passo.",
+      "trap": "Proporção inacreditável. De 5 horas para 20 minutos convence. De 5 horas para 8 segundos, não."
+    },
+    {
+      "id": 18,
+      "name": "A regra impopular",
+      "template": "Eu não {prática amplamente aceita}. Nunca. O motivo é este.",
+      "example": "Eu não faço reunião de diagnóstico. Nunca.",
+      "best_for": "Posicionamento. Atrai os clientes certos afastando os errados.",
+      "trap": "Regra que você quebra o tempo todo. Alguém nos comentários vai saber."
+    },
+    {
+      "id": 19,
+      "name": "Lacuna de curiosidade",
+      "template": "{A/o} {superlativo} {coisa} que eu já {verbo} {quebrou a regra óbvia}.",
+      "example": "A melhor contratação que já fiz foi mal na entrevista.",
+      "best_for": "Aberturas que forçam o toque em 'ver mais'.",
+      "trap": "Lacuna que você nunca fecha. Entregue até a linha 4 ou você escreveu caça-clique."
+    },
+    {
+      "id": 20,
+      "name": "A desistência",
+      "template": "Eu {dispensei/larguei/apaguei/cancelei} {algo valioso}. {Resultado}.",
+      "example": "Dispensei em janeiro o cliente que mais pagava. O faturamento subiu 30%.",
+      "best_for": "Posts de valores com resultado de negócio junto. Engajamento muito alto.",
+      "trap": "Desistir sem custo. Diga o que custou de verdade ou parece teatro."
+    },
+    {
+      "id": 21,
+      "name": "Valor direto",
+      "template": "Este é {o material} exato que usei para {resultado específico}. Pode copiar.",
+      "example": "Este é o e-mail exato de 4 linhas que usei para reabrir 3 negócios perdidos. Pode copiar.",
+      "best_for": "Materiais gratuitos e posts de 'comente e receba o link'. A maior conversão das 21.",
+      "trap": "Fazer a pessoa pedir algo que você poderia ter postado. Entregue o material no próprio post."
+    }
+  ]
+}
